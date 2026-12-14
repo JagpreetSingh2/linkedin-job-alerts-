@@ -5,11 +5,13 @@ import os
 # Narrow queries beat one broad one: each stays well under LinkedIn's
 # rate limit instead of paging deep enough to get blocked.
 ROLES = [
-    "machine learning engineer",
-    "data engineer",
-    "data scientist",
-    "data analyst",
-    "ai engineer",
+    "operations analyst",
+    "workforce planning analyst",
+    "workforce management",
+    "scheduling coordinator",
+    "operations team leader",
+    "operations coordinator",
+    "resource planner",
 ]
 
 # Open to anywhere in Ireland, so search the country rather than a city list.
@@ -28,13 +30,8 @@ USE_GRADIRELAND = True
 # returns almost nothing. The adapter walks the whole live catalogue instead
 # and matches these against the title.
 GRADIRELAND_KEYWORDS = [
-    "data", "machine learning", "ai ", "artificial intelligence",
-    "analyst", "analytics", "python", "software engineer",
-    # It is a graduate board, so the programme words matter as much as the
-    # role words. The catalogue walk is a fixed cost, so more terms are free.
-    "graduate", "intern", "placement", "trainee",
-    "quantitative", "research", "statistic", "modelling",
-    "engineer", "developer", "scientist", "technology",
+    "operations", "workforce", "planning", "scheduling",
+    "coordinator", "supply chain", "graduate", "trainee",
 ]
 COUNTRY = "Ireland"
 
