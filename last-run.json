@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-29T13:54:25+00:00",
+  "at": "2026-12-30T13:07:23+00:00",
   "dedupe": {
     "dup_content": 4,
-    "dup_id": 48,
-    "new": 63,
+    "dup_id": 59,
+    "new": 52,
     "repost": 0,
     "total": 115
   },
@@ -14,19 +14,19 @@
   ],
   "fetched": {
     "_dropped": {
-      "by_title": 127,
-      "dup_in_run": 56
+      "by_title": 114,
+      "dup_in_run": 21
     },
     "_enrichment": {
       "dead": 0,
-      "enriched": 8,
-      "reclassified": 3,
-      "with_applicants": 8
+      "enriched": 4,
+      "reclassified": 1,
+      "with_applicants": 4
     },
     "gradireland": 39,
-    "indeed": 36,
-    "linkedin": 223
+    "indeed": 47,
+    "linkedin": 164
   },
-  "new": 63,
+  "new": 52,
   "recipients": 1
 }
